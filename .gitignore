@@ -1,0 +1,23 @@
+# Criado por https://www.toptal.com/developers/gitignore/api/visualstudiocode
+# Edite em https://www.toptal.com/developers/gitignore?templates=visualstudiocode
+
+### VisualStudioCode ###
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# Histórico Local para Visual Studio Code
+.história/
+
+# Extensões do Visual Studio Code criadas
+*.vsix
+
+### Patch do Visual Studio Code ###
+# Ignorar todo o histórico local dos arquivos
+.história
+.ionídeo
+
+# Fim de https://www.toptal.com/developers/gitignore/api/visualstudiocode
